@@ -3,7 +3,7 @@
 A responsive, single-page agency-style website built as a frontend practice project. The design includes a landing section, feature cards, services, portfolio, about, and contact sections.
 
 ## Preview
-![Leon template portfolio image](./Image/Portfolio-1.jpeg)
+![Leon template portfolio image](./Image/Templet-img.png)
 
 ## Features
 - Multi-section landing page layout.
